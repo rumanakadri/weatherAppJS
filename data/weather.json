@@ -8,39 +8,39 @@
       "id": 721,
       "main": "Haze",
       "description": "haze",
-      "icon": "50d"
+      "icon": "50n"
     }
   ],
   "base": "stations",
   "main": {
-    "temp": 30.99,
-    "feels_like": 30.49,
-    "temp_min": 30.99,
-    "temp_max": 30.99,
-    "pressure": 1016,
-    "humidity": 37,
-    "sea_level": 1016,
-    "grnd_level": 1015
+    "temp": 22.99,
+    "feels_like": 22.81,
+    "temp_min": 22.99,
+    "temp_max": 22.99,
+    "pressure": 1015,
+    "humidity": 56,
+    "sea_level": 1015,
+    "grnd_level": 1014
   },
-  "visibility": 3500,
+  "visibility": 4000,
   "wind": {
     "speed": 2.57,
-    "deg": 90
+    "deg": 10
   },
   "clouds": {
-    "all": 51
+    "all": 72
   },
-  "dt": 1796021180,
+  "dt": 1796072050,
   "sys": {
     "type": 1,
     "id": 9071,
     "country": "IN",
-    "sunrise": 1796002127,
-    "sunset": 1796041560
+    "sunrise": 1796088566,
+    "sunset": 1796127964
   },
   "timezone": 19800,
   "id": 1255364,
   "name": "Surat",
   "cod": 200,
-  "_last_updated_utc": "2026-11-30T06:46:20.607Z"
+  "_last_updated_utc": "2026-11-30T20:54:10.408Z"
 }
