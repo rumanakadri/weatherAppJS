@@ -5,32 +5,32 @@
   },
   "weather": [
     {
-      "id": 701,
-      "main": "Mist",
-      "description": "mist",
-      "icon": "50d"
+      "id": 721,
+      "main": "Haze",
+      "description": "haze",
+      "icon": "50n"
     }
   ],
   "base": "stations",
   "main": {
-    "temp": 26.99,
-    "feels_like": 27.86,
-    "temp_min": 26.99,
-    "temp_max": 26.99,
-    "pressure": 1015,
-    "humidity": 57,
-    "sea_level": 1015,
-    "grnd_level": 1014
+    "temp": 24.99,
+    "feels_like": 25.14,
+    "temp_min": 24.99,
+    "temp_max": 24.99,
+    "pressure": 1014,
+    "humidity": 61,
+    "sea_level": 1014,
+    "grnd_level": 1012
   },
-  "visibility": 1000,
+  "visibility": 4000,
   "wind": {
-    "speed": 1.03,
+    "speed": 3.6,
     "deg": 10
   },
   "clouds": {
     "all": 0
   },
-  "dt": 1796705437,
+  "dt": 1796751840,
   "sys": {
     "type": 1,
     "id": 9071,
@@ -42,5 +42,5 @@
   "id": 1255364,
   "name": "Surat",
   "cod": 200,
-  "_last_updated_utc": "2026-12-08T04:50:37.943Z"
+  "_last_updated_utc": "2026-12-08T17:48:02.393Z"
 }
