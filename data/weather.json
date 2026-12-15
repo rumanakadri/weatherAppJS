@@ -13,34 +13,34 @@
   ],
   "base": "stations",
   "main": {
-    "temp": 25.99,
-    "feels_like": 25.99,
-    "temp_min": 25.99,
-    "temp_max": 25.99,
+    "temp": 24.99,
+    "feels_like": 24.69,
+    "temp_min": 24.99,
+    "temp_max": 24.99,
     "pressure": 1015,
-    "humidity": 47,
+    "humidity": 44,
     "sea_level": 1015,
-    "grnd_level": 1013
+    "grnd_level": 1015
   },
   "visibility": 3000,
   "wind": {
     "speed": 3.09,
-    "deg": 20
+    "deg": 70
   },
   "clouds": {
-    "all": 1
+    "all": 0
   },
-  "dt": 1797228479,
+  "dt": 1797308907,
   "sys": {
     "type": 1,
     "id": 9071,
     "country": "IN",
-    "sunrise": 1797212250,
-    "sunset": 1797251337
+    "sunrise": 1797298684,
+    "sunset": 1797337759
   },
   "timezone": 19800,
   "id": 1255364,
   "name": "Surat",
   "cod": 200,
-  "_last_updated_utc": "2026-12-14T06:07:59.189Z"
+  "_last_updated_utc": "2026-12-15T04:36:27.274Z"
 }
