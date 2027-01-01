@@ -13,24 +13,24 @@
   ],
   "base": "stations",
   "main": {
-    "temp": 19.99,
-    "feels_like": 19.72,
-    "temp_min": 19.99,
-    "temp_max": 19.99,
+    "temp": 17.99,
+    "feels_like": 17.72,
+    "temp_min": 17.99,
+    "temp_max": 17.99,
     "pressure": 1014,
-    "humidity": 64,
+    "humidity": 72,
     "sea_level": 1014,
     "grnd_level": 1013
   },
-  "visibility": 3000,
+  "visibility": 2000,
   "wind": {
-    "speed": 4.12,
-    "deg": 350
+    "speed": 2.57,
+    "deg": 340
   },
   "clouds": {
-    "all": 88
+    "all": 100
   },
-  "dt": 1798746294,
+  "dt": 1798766040,
   "sys": {
     "type": 1,
     "id": 9071,
@@ -42,5 +42,5 @@
   "id": 1255364,
   "name": "Surat",
   "cod": 200,
-  "_last_updated_utc": "2026-12-31T19:44:54.704Z"
+  "_last_updated_utc": "2027-01-01T01:14:14.741Z"
 }
